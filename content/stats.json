@@ -1,0 +1,25 @@
+{
+  "baslik": "Dört rakam, tek sorun: gençler üretime katılamıyor.",
+  "items": [
+    {
+      "rakam": "%23,3",
+      "aciklama": "Ne okulda ne işte olan 15–24 yaş genç oranı (2025)",
+      "kaynak": "TÜİK İstatistiklerle Gençlik 2025"
+    },
+    {
+      "rakam": "%36–38",
+      "aciklama": "Yaklaşık geniş tanımlı genç işsizliği (2026 1. çeyrek)",
+      "kaynak": "Sözcü, TÜİK verisinden hesaplama"
+    },
+    {
+      "rakam": "%62,4",
+      "aciklama": "Vergi gelirinin tüketimden alınan dolaylı vergilerden gelen payı (2025)",
+      "kaynak": "T24, 2025 vergi karnesi"
+    },
+    {
+      "rakam": "%2,2",
+      "aciklama": "Üniversite mezunlarının yurt dışına göç oranı, 2015'ten beri en yüksek (2025)",
+      "kaynak": "TÜİK Beyin Göçü 2025"
+    }
+  ]
+}

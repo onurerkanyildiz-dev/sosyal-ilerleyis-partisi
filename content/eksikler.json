@@ -1,0 +1,147 @@
+[
+  {
+    "slug": "siyasetci-maaslari",
+    "no": 1,
+    "baslik": "Siyasetçi maaşları halktan kopmuş",
+    "sorun": "Ocak 2026'da milletvekili maaşı 273.196 TL oldu. Bu, net asgari ücretin (28.075 TL) yaklaşık 9,7 katı. Oran 2024'te 6,5 kattı. Kamunun elinde yaklaşık 116 bin taşıt var.",
+    "kaynak": "isinolsa.com, YatırımX (Ocak 2026); Paratic (kamu taşıt envanteri)",
+    "cozumler": [
+      "Vekil, bakan ve üst bürokrat maaşı net asgari ücretin en fazla 4 katına sabitlenir.",
+      "Emekli vekilin ikinci maaş (çift maaş) alması sona erer.",
+      "Makam aracı yalnızca güvenlik gerektiren görevlerde. Diğerleri toplu taşıma kartı ve havuz araçla.",
+      "Tasarruf her yıl kuruşu kuruşuna Üret Türkiye fonuna aktarılır ve açıklanır.",
+      "Partimizin vekilleri bu kuralı yasalaşmadan önce kendileri uygular. Uygulama biçimi avukatla belirlenecek."
+    ],
+    "etkilesim": "maas-hesaplayici"
+  },
+  {
+    "slug": "liyakat",
+    "no": 2,
+    "baslik": "Torpil, liyakatin önünde",
+    "sorun": "Gençler diplomanın değil referansın işe yaradığını düşünüyor. Kayırmacılık gençleri eğitimden ve kamudan uzaklaştırıyor. Atamaların gerekçesi çoğu zaman kamuoyuyla paylaşılmıyor.",
+    "kaynak": "Eğitim-İş gençlik raporu (2026)",
+    "cozumler": [
+      "Açık atama kaydı: üst düzey her atama gerekçesi ve puanıyla yayımlanır.",
+      "Kamu mülakatları kayda alınır. Aday puan dökümünü görür ve itiraz edebilir.",
+      "Bağımsız Liyakat Kurulu atamaları denetler ve rapor yayımlar.",
+      "Kör ön eleme: ilk değerlendirmede ad, memleket ve tanıdık görünmez."
+    ]
+  },
+  {
+    "slug": "genc-issizlik",
+    "no": 3,
+    "baslik": "Gençler ne okulda ne işte",
+    "sorun": "15–24 yaş gençlerin %23,3'ü ne eğitimde ne istihdamda (2025). Genç kadınlarda oran %30,9. Geniş tanımlı genç işsizliği %36–38 civarında.",
+    "kaynak": "TÜİK İstatistiklerle Gençlik 2025; Sözcü (2026 1. çeyrek)",
+    "cozumler": [
+      "Üret Türkiye: fikirden ihracata ücretsiz, 10 hatlı üretim zinciri.",
+      "İkinci Şans Okulu: çocuk bakımı desteğiyle kısa, sertifikalı meslek eğitimi.",
+      "Okula ara verip üreten genç, eğitime cezasız geri döner.",
+      "Hedef: NEET oranını 5 yılda AB ortalamasına yaklaştırmak."
+    ]
+  },
+  {
+    "slug": "beyin-gocu",
+    "no": 4,
+    "baslik": "Nitelikli gençler ülkeyi terk ediyor",
+    "sorun": "Üniversite mezunlarının yurt dışına göç oranı 2025'te %2,2 ile 2015'ten bu yana en yüksek seviyeye çıktı. Bilişim mezunu erkeklerde oran %8,2.",
+    "kaynak": "TÜİK Yükseköğretim Beyin Göçü İstatistikleri 2025",
+    "cozumler": [
+      "Yetenek Kapısı: yurt dışındaki gençlere kamuda ve projelerde dönemlik görev.",
+      "Beyin göçünü beyin dolaşımına çevirmek: diasporadaki Türk mühendislerle uzaktan ortak projeler.",
+      "Yazılım ve oyun stüdyolarına dijital ihracat desteği (Üret Türkiye 3. hat).",
+      "Gitmeyi düşünen gence 'kal ve kur' paketi: ücretsiz ofis, mentor ve ilk müşteri eşleştirmesi."
+    ]
+  },
+  {
+    "slug": "vergi",
+    "no": 5,
+    "baslik": "Vergi yükü tüketimde, üretimde değil",
+    "sorun": "2025'te vergi gelirinin %62,4'ü KDV ve ÖTV gibi dolaylı vergilerden geldi. Yük, geliri ne olursa olsun herkesin market sepetinde.",
+    "kaynak": "T24, 2025 yılı vergi karnesi",
+    "cozumler": [
+      "Vergiyi kaldırmıyoruz. Gelirin tüketimden değil, üretimden büyümesini istiyoruz.",
+      "Programdan çıkan genç üreticiye ilk 3 yıl sade ve düşük vergili 'Genç Üretici' statüsü.",
+      "Dolaylı vergi payını, üretim tabanı genişledikçe yıllık hedeflerle düşürmek.",
+      "Her vergi kararı için gençler üzerindeki etki analizi yayımlanır."
+    ]
+  },
+  {
+    "slug": "gida-fiyatlari",
+    "no": 6,
+    "baslik": "Tarlada ucuz, rafta pahalı",
+    "sorun": "Üretici ile market fiyatı arasındaki fark ürün bazında %300–400'e çıkabiliyor. Örneğin bir ayda patateste fark %382,9'a ulaştı.",
+    "kaynak": "TZOB aylık üretici-market fiyat verileri",
+    "cozumler": [
+      "Tarladan Kapıya: genç üretici kooperatiflerinin doğrudan satış yaptığı, kamu destekli dijital pazar yeri.",
+      "Her ilçede belediye destekli üretici pazarı ve soğuk hava deposu.",
+      "Fiyat zincirinde her halkanın payını gösteren açık 'makas endeksi'.",
+      "Okul, hastane ve yurtların gıda alımında yerel genç üreticiye öncelik."
+    ]
+  },
+  {
+    "slug": "enerji",
+    "no": 7,
+    "baslik": "Enerji dışa bağımlı, fatura ağır",
+    "sorun": "Türkiye 2025'te net enerji ithalatına 47,2 milyar dolar ödedi. Enerji ihtiyacının yaklaşık üçte ikisi ithal fosil yakıtla karşılanıyor.",
+    "kaynak": "BloombergHT (Mart 2026); Ember (2026)",
+    "cozumler": [
+      "Güneş Kooperatifleri: gençlerin kurduğu, kamu çatılarına ve atıl arazilere panel kuran yerel enerji şirketleri.",
+      "Okul, cami, spor salonu ve belediye binası çatıları güneş santrali için gençlere açılır.",
+      "Isı pompası ve çatı GES montajı için ücretsiz teknisyen eğitimi.",
+      "Üretilen enerji önce o mahallede, uygun fiyatla kullanılır."
+    ]
+  },
+  {
+    "slug": "deprem",
+    "no": 8,
+    "baslik": "Deprem riski bekliyor, usta eksik",
+    "sorun": "Kentsel dönüşüm çalışmalarında 1 milyon 480 bin bağımsız birim riskli olarak tespit edildi. Dönüşümün hızı nitelikli usta ve mühendis sayısıyla sınırlı.",
+    "kaynak": "Sözcü (kentsel dönüşüm verileri, 2026)",
+    "cozumler": [
+      "Güçlendirme Ustaları Akademisi: ücretsiz, sertifikalı kalıp, demir, beton ve güçlendirme eğitimi.",
+      "Gençlerin kurduğu denetim ve güçlendirme şirketlerine kamu işlerinde öncelik.",
+      "Bina bazında değil ada bazında, mahalleliyle birlikte tasarlanan dönüşüm.",
+      "Açık deprem haritası: her binanın risk durumu ve dönüşüm sırası sorgulanabilir."
+    ]
+  },
+  {
+    "slug": "konut",
+    "no": 9,
+    "baslik": "Gençler ev kuramıyor",
+    "sorun": "Yüksek kira ve konut fiyatları gençlerin aileden ayrılmasını, evlenmesini ve başka şehre taşınmasını geciktiriyor.",
+    "kaynak": "Sayısal hedefler kuruluş öncesi konut raporunda belirlenecek.",
+    "cozumler": [
+      "Gençlik Konutu: kamu arazisinde, kirası gelirin belli bir oranını geçmeyen konutlar.",
+      "Öğrenci yurtlarında ücretsiz ya da maliyetine kapasite artışı.",
+      "Boş kamu binalarının ortak yaşam ve çalışma alanına dönüştürülmesi.",
+      "İlk ev için kamu güvenceli, uzun vadeli genç kredi modeli."
+    ]
+  },
+  {
+    "slug": "kadin-istihdami",
+    "no": 10,
+    "baslik": "Genç kadınlar iş hayatının dışında",
+    "sorun": "Genç kadınların %30,9'u ne okulda ne işte. Erkeklerde oran %16,3. Çocuk ve yaşlı bakımı yükü kadınları üretimden koparıyor.",
+    "kaynak": "TÜİK İstatistiklerle Gençlik 2025",
+    "cozumler": [
+      "Bakım Kooperatifleri: gençlerin kurduğu mahalle kreşleri ve yaşlı bakım hizmetleri.",
+      "Üretim kamplarında ücretsiz çocuk bakımı.",
+      "Kadın üreticilere e-ihracat ve marka desteği.",
+      "Her programda kadın katılım oranı ayrı raporlanır."
+    ]
+  },
+  {
+    "slug": "burokrasi",
+    "no": 11,
+    "baslik": "Bürokrasi yoruyor, kamu bağırıyor",
+    "sorun": "Bir genç için şirket kurmak, izin almak ya da bir kamu kurumunda işini çözmek uzun, belirsiz ve stresli.",
+    "kaynak": "Ölçüm için kuruluş öncesi 'Kamu Deneyimi Anketi' yapılacak.",
+    "cozumler": [
+      "Tek ekran, tek gün: şirket, kooperatif ve kira işlemleri e-Devlet'te bir günde biter.",
+      "Kamu kurumlarında bekleme süresine üst sınır ve sade dil zorunluluğu.",
+      "30 yaş altına ücretsiz ve hızlı psikolojik destek.",
+      "Her yeni düzenlemeye 'gençlerin stresini artırıyor mu?' testi."
+    ]
+  }
+]

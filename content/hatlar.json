@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "sera-ve-dikey-tarim",
+    "no": 1,
+    "ad": "Akıllı Sera ve Dikey Tarım",
+    "ozet": "Çilek, domates, mantar, fide. Sensörlü sera, topraksız tarım.",
+    "eksik": "Gıda fiyatı, kırsal göç",
+    "eksikSlug": "gida-fiyatlari",
+    "ornekler": [
+      "Sensörlü sera ve topraksız yetiştirme",
+      "Dikey mantar ve fide üretimi",
+      "Yerel markayla doğrudan satış"
+    ],
+    "hikaye": "Elif, 23, Aydın: 6 haftalık kamptan sonra 1 dönüm hazine arazisinde anahtar teslim sera. İlk hasatta ortak markayla Avrupa'ya satış."
+  },
+  {
+    "slug": "gunes-kooperatifleri",
+    "no": 2,
+    "ad": "Güneş Kooperatifleri",
+    "ozet": "Kamu çatılarında ve atıl arazide gençlerin işlettiği güneş santralleri.",
+    "eksik": "Enerji ithalatı",
+    "eksikSlug": "enerji",
+    "ornekler": [
+      "Okul ve spor salonu çatı GES'leri",
+      "Mahalle kooperatifi elektrik satışı",
+      "Isı pompası montaj ekipleri"
+    ],
+    "hikaye": "Zeynep ve 6 arkadaşı, Konya: okul ve spor salonu çatılarına panel. Elektrik mahalleye uygun fiyatla."
+  },
+  {
+    "slug": "oyun-ve-yazilim",
+    "no": 3,
+    "ad": "Oyun ve Yazılım Stüdyoları",
+    "ozet": "Mobil oyun, SaaS, e-ticaret yazılımı. Dijital ihracat.",
+    "eksik": "Beyin göçü",
+    "eksikSlug": "beyin-gocu",
+    "ornekler": [
+      "Mobil oyun stüdyoları",
+      "KOBİ'ler için SaaS araçları",
+      "E-ticaret ve lojistik yazılımları"
+    ],
+    "hikaye": "Mert, 21, Erzurum: yurt dışına gitmek yerine ücretsiz ofis ve yayıncı eşleştirmesiyle 3 kişilik stüdyo."
+  },
+  {
+    "slug": "guclendirme-ustalari",
+    "no": 4,
+    "ad": "Güçlendirme Ustaları",
+    "ozet": "Deprem güçlendirme, kalıp, yapı denetimi ekipleri.",
+    "eksik": "Deprem riski",
+    "eksikSlug": "deprem",
+    "ornekler": [
+      "Kalıp ve demir ekipleri",
+      "Güçlendirme denetim şirketleri",
+      "Ada bazlı dönüşüm tasarımı"
+    ],
+    "hikaye": "Temsili örnek: genç mühendis ekibi, mahalleliyle birlikte ada bazlı güçlendirme planı hazırlar."
+  },
+  {
+    "slug": "anadolu-tasarim",
+    "no": 5,
+    "ad": "Anadolu Tasarım Atölyeleri",
+    "ozet": "Halı, seramik, bakır, tekstil: zanaattan küresel markaya.",
+    "eksik": "Kaybolan zanaat",
+    "eksikSlug": null,
+    "ornekler": [
+      "Halı ve kilim tasarım atölyeleri",
+      "Seramik ve bakır ürün markaları",
+      "Tekstil ihracat koleksiyonları"
+    ],
+    "hikaye": "Temsili örnek: Anadolu motiflerini çağdaş ürünlere taşıyan genç tasarım kooperatifi."
+  },
+  {
+    "slug": "koy-turizmi",
+    "no": 6,
+    "ad": "Köy Turizmi ve Gençlik Hostelleri",
+    "ozet": "Boşalan köy evlerinde konaklama, rota, yerel mutfak.",
+    "eksik": "Köylerin boşalması",
+    "eksikSlug": null,
+    "ornekler": [
+      "Köy hostelleri",
+      "Yerel mutfak rotaları",
+      "Doğa ve kültür turları"
+    ],
+    "hikaye": "Temsili örnek: boşalan köy evlerini gençlik hostel ağına dönüştüren ekip."
+  },
+  {
+    "slug": "mavi-ekonomi",
+    "no": 7,
+    "ad": "Mavi Ekonomi",
+    "ozet": "Sürdürülebilir balıkçılık, deniz ürünleri işleme, kıyı turizmi.",
+    "eksik": "Kıyı istihdamı",
+    "eksikSlug": null,
+    "ornekler": [
+      "Sürdürülebilir balıkçılık kooperatifleri",
+      "Deniz ürünleri işleme",
+      "Kıyı turizmi deneyimleri"
+    ],
+    "hikaye": "Temsili örnek: kıyı kasabasında sürdürülebilir deniz ürünleri işleyen genç kooperatif."
+  },
+  {
+    "slug": "bakim-kooperatifleri",
+    "no": 8,
+    "ad": "Bakım Kooperatifleri",
+    "ozet": "Mahalle kreşleri, yaşlı bakımı, evde sağlık desteği.",
+    "eksik": "Kadın istihdamı",
+    "eksikSlug": "kadin-istihdami",
+    "ornekler": [
+      "Mahalle kreşleri",
+      "Yaşlı bakım hizmetleri",
+      "Evde sağlık desteği"
+    ],
+    "hikaye": "Temsili örnek: mahalle kreşi ve yaşlı bakımını birlikte yürüten genç bakım kooperatifi."
+  },
+  {
+    "slug": "dongusel-ekonomi",
+    "no": 9,
+    "ad": "Döngüsel Ekonomi",
+    "ozet": "Geri dönüşüm, ikinci el elektronik onarımı, ileri dönüşüm tasarımı.",
+    "eksik": "Atık ve israf",
+    "eksikSlug": null,
+    "ornekler": [
+      "Elektronik onarım atölyeleri",
+      "İleri dönüşüm tasarım stüdyoları",
+      "Yerel geri dönüşüm merkezleri"
+    ],
+    "hikaye": "Temsili örnek: ikinci el elektronik onarımıyla mahalle atölyesi kuran genç ekip."
+  },
+  {
+    "slug": "yapay-zeka-atolyeleri",
+    "no": 10,
+    "ad": "Yapay Zekâ ve Veri Atölyeleri",
+    "ozet": "Belediye ve KOBİ'ler için veri etiketleme, otomasyon, YZ çözümleri.",
+    "eksik": "Geleceğin meslekleri",
+    "eksikSlug": "beyin-gocu",
+    "ornekler": [
+      "Veri etiketleme ekipleri",
+      "Belediye otomasyon araçları",
+      "KOBİ'ler için YZ çözümleri"
+    ],
+    "hikaye": "Temsili örnek: belediye ve KOBİ'lere veri otomasyonu sunan genç YZ atölyesi."
+  }
+]
