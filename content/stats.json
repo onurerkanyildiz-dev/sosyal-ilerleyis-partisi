@@ -1,25 +1,31 @@
 {
-  "baslik": "Dört rakam, tek sorun: gençler üretime katılamıyor.",
+  "baslik": "Dört rakam, tek sorun",
+  "altBaslik": "Gençler üretime katılamıyor. Devlet de gelirini üretimden değil, market sepetinden topluyor.",
+  "vurgu": {
+    "baslik": "Her dört gençten biri ne okulda ne işte",
+    "metin": "15–24 yaş, 2025. Türkiye’deki oran AB ortalamasının iki buçuk katından fazla.",
+    "kaynak": "TÜİK, İstatistiklerle Gençlik 2025 (BloombergHT); AB ortalaması için Sözcü, 2026"
+  },
   "items": [
     {
       "rakam": "%23,3",
-      "aciklama": "Ne okulda ne işte olan 15–24 yaş genç oranı (2025)",
+      "aciklama": "15–24 yaş gençlerin ne okulda ne işte olma oranı (2025). Genç kadınlarda %30,9.",
       "kaynak": "TÜİK İstatistiklerle Gençlik 2025"
     },
     {
       "rakam": "%36–38",
-      "aciklama": "Yaklaşık geniş tanımlı genç işsizliği (2026 1. çeyrek)",
+      "aciklama": "Yaklaşık geniş tanımlı genç işsizliği (2026’nın ilk çeyreği).",
       "kaynak": "Sözcü, TÜİK verisinden hesaplama"
     },
     {
       "rakam": "%62,4",
-      "aciklama": "Vergi gelirinin tüketimden alınan dolaylı vergilerden gelen payı (2025)",
+      "aciklama": "Vergi gelirinin KDV, ÖTV gibi tüketimden alınan vergilerden gelen payı (2025).",
       "kaynak": "T24, 2025 vergi karnesi"
     },
     {
       "rakam": "%2,2",
-      "aciklama": "Üniversite mezunlarının yurt dışına göç oranı, 2015'ten beri en yüksek (2025)",
-      "kaynak": "TÜİK Beyin Göçü 2025"
+      "aciklama": "Üniversite mezunlarının yurt dışına göç oranı (2025). 2015’ten beri en yüksek.",
+      "kaynak": "TÜİK Yükseköğretim Beyin Göçü 2025"
     }
   ]
 }

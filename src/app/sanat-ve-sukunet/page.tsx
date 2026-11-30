@@ -8,15 +8,13 @@ export const metadata: Metadata = {
 const party = [
   "Hakaret ve nefret dili disiplin konusudur",
   "Mitingler konser, sergi ve açık hava tiyatrosuyla birlikte",
-  "Süreli toplantılar ve yazılı gerekçeli kararlar",
+  "Süreli toplantılar, yazılı gerekçeli kararlar",
 ];
 
 const state = [
   "Her ilçede gençlere ücretsiz sanat evi",
-  "Yeni kamu binalarında genç sanatçılara pay",
-  "Bekleme süresine üst sınır, sade resmi dil",
+  "Kamu dairelerinde bekleme süresine üst sınır, sade dil",
   "30 yaş altına ücretsiz psikolojik destek",
-  'Her düzenlemeye "stres testi"',
 ];
 
 export default function SanatVeSukunetPage() {
@@ -24,11 +22,11 @@ export default function SanatVeSukunetPage() {
     <>
       <PageHero
         eyebrow="Nasıl yöneteceğiz"
-        title="Bağırmadan yöneten Türkiye."
-        lead="Sanat temelli yönetim, devletin gençlerle bağırarak değil, estetikle ve saygıyla konuşması demektir."
+        title="Bağırmadan yöneten Türkiye"
+        lead="Sanat yönetimin süsü değil, yöntemi. Devlet gençlerle bağırarak değil, saygıyla ve estetikle konuşur."
       />
       <section className="container-site grid gap-6 py-14 sm:py-16 lg:grid-cols-2">
-        <article className="rounded-card border border-ink/10 bg-white/80 p-6 shadow-soft sm:p-8">
+        <article className="card-surface p-6 sm:p-8">
           <h2 className="text-xl font-extrabold text-ink">Partide</h2>
           <ul className="mt-5 space-y-3">
             {party.map((item) => (
@@ -39,11 +37,14 @@ export default function SanatVeSukunetPage() {
             ))}
           </ul>
         </article>
-        <article className="rounded-card bg-ink p-6 text-cream sm:p-8">
-          <h2 className="text-xl font-extrabold">Devlette</h2>
-          <ul className="mt-5 space-y-3">
+        <article className="ink-panel p-6 sm:p-8">
+          <h2 className="relative text-xl font-extrabold">Devlette</h2>
+          <ul className="relative mt-5 space-y-3">
             {state.map((item) => (
-              <li key={item} className="flex gap-3 text-sm leading-relaxed text-cream/85">
+              <li
+                key={item}
+                className="flex gap-3 text-sm leading-relaxed text-cream/85"
+              >
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-coral" />
                 {item}
               </li>

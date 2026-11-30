@@ -23,7 +23,7 @@ export function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-50 transition duration-300 ${
+      className={`sticky top-0 z-40 transition duration-300 ${
         scrolled
           ? "border-b border-ink/10 bg-cream/90 shadow-soft backdrop-blur-md"
           : "bg-transparent"
@@ -31,10 +31,10 @@ export function Header() {
     >
       <div className="container-site flex h-16 items-center justify-between gap-4 lg:h-[4.5rem]">
         <Link href="/" className="group flex min-w-0 items-center gap-3">
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-card bg-ink text-xs font-extrabold tracking-wide text-cream transition group-hover:bg-coral">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-card bg-ink text-xs font-extrabold tracking-wide text-cream shadow-soft transition duration-300 group-hover:bg-coral">
             SİP
           </span>
-          <span className="truncate text-sm font-bold text-ink sm:text-base">
+          <span className="truncate text-sm font-bold tracking-tight text-ink sm:text-base">
             Sosyal İlerleyiş Partisi
           </span>
         </Link>
@@ -57,7 +57,7 @@ export function Header() {
               </Link>
             );
           })}
-          <Link href="/katil" className="btn-primary ml-2 px-4 py-2.5">
+          <Link href="/katil" className="btn-primary ml-2 !px-4 !py-2.5">
             Katıl
           </Link>
         </nav>
@@ -106,6 +106,9 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
+            <Link href="/ilkeler" className="rounded-card px-3 py-3 text-base font-medium text-ink hover:bg-ink/5">
+              İlkeler
+            </Link>
             <Link href="/katil" className="btn-primary mt-2 text-center">
               Katıl
             </Link>

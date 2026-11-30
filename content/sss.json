@@ -1,23 +1,23 @@
 [
   {
     "soru": "Vergisiz devlet olur mu?",
-    "cevap": "Vergiyi kaldırmıyoruz. Gelirin tüketimden değil üretimden büyümesini istiyoruz. Üretmeyen her genç üretici oldukça kendi vergisini öder. Ayrıntılı maliyet modelimizi yakında yayımlayacağız."
+    "cevap": "Vergiyi kaldırmıyoruz. Gelirin tüketimden değil üretimden büyümesini istiyoruz. Üreten her genç kendi vergisini öder."
   },
   {
     "soru": "Bu kadar ücretsiz destek nasıl finanse edilecek?",
-    "cevap": "Siyasetçi maaşları ve kamu israfındaki tasarruf ilk kaynaktır. Program, mevcut dağınık destek kalemlerini tek çatıda toplar. Rakamlı modelimiz hazırlanıyor."
+    "cevap": "İlk kaynak siyasetçi maaşları ve kamu israfındaki tasarruf. Kamuda 2024–2025’te tasarruf tedbirleriyle 484 milyar TL tasarruf sağlandığı açıklandı; biz bunu geçici genelge değil kalıcı kanun yapacağız. Dağınık destekler Üret Türkiye çatısında birleşir. Rakamlı maliyet modelimizi kurucumuz hazırlıyor ve açıklayacak."
   },
   {
     "soru": "Devlet hangi işin tutacağını nereden bilecek?",
-    "cevap": "Kontenjanlar talep haritasına göre açılır. Sonuçlar il il her çeyrek yayımlanır. Tutmayan hat kapatılır."
+    "cevap": "Kontenjanlar talep haritasına göre açılır. Sonuçlar il il her çeyrek yayımlanır. Tutmayan hat kapatılır. Önce pilot iller; açık karnede başarılı olan büyür."
   },
   {
     "soru": "Ücretsiz destek suiistimal edilmez mi?",
     "cevap": "Kör eleme yapılır. Alan mülk olarak değil kullanım hakkı olarak verilir. Üretim durursa hak geri alınır."
   },
   {
-    "soru": "Vekil maaşını düşürmek iyi insanları siyasetten uzaklaştırmaz mı?",
-    "cevap": "4 asgari ücret hâlâ yüksek bir gelirdir. Siyasete çekmesi gereken şey para değil, hizmet ve liyakattir."
+    "soru": "Maaşı düşürmek iyi insanları uzaklaştırmaz mı?",
+    "cevap": "Asgari ücretin 4 katı hâlâ iyi bir gelir. Siyasete çekmesi gereken para değil, hizmet ve liyakat."
   },
   {
     "soru": "Sanat temelli yönetim ciddi bir fikir mi?",
@@ -25,10 +25,10 @@
   },
   {
     "soru": "Sağcı mısınız, solcu mu?",
-    "cevap": "Üretim ve liyakat partisiyiz. Sorduğumuz soru \"kimden alalım?\" değil, \"kimi üretici yapalım?\"."
+    "cevap": "Üretim ve liyakat partisiyiz. Sorumuz “kimden alalım?” değil, “kimi üretici yapalım?”."
   },
   {
     "soru": "18 yaşından küçüğüm, katılabilir miyim?",
-    "cevap": "Yasa gereği üye olamazsın. Fikir Borsası'nı okuyabilir ve 18 yaşına girdiğinde aramıza katılabilirsin."
+    "cevap": "Yasa gereği üye olamazsın. Fikir Borsası’nı okuyabilir ve 18 yaşına girdiğinde aramıza katılabilirsin."
   }
 ]

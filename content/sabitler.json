@@ -5,6 +5,22 @@
   "kaynak": "isinolsa.com, YatırımX (Ocak 2026)",
   "maxKat": 4,
   "slogan": "Para değil, yetenek.",
+  "tagline": "Türkiye’nin gençlerini vergi mükellefi değil üretici yapan, liyakatle ve sakin bir dille yöneten yeni bir siyaset.",
+  "acilissorusu": "Bu ülkede yetenek mi kazanıyor, tanıdık mı?",
+  "acilissorusuAlt": "Milyonlarca genç bu sorunun cevabını her gün yaşıyor. Biz cevabı değiştirmek için yola çıktık.",
+  "manifesto": {
+    "baslik": "Bu ülkenin en büyük hazinesi yerin altında değil.",
+    "govde": "Evde, kafede, iş kuyruğunda bekleyen milyonlarca gençte. O hazineyi kullanmayan bir ülke fakirleşir. Biz onu üretime, yönetime ve özgürlüğe çevirmek için geldik."
+  },
+  "misyon": "Her gence, parasına göre değil, yeteneğine göre üretme, yönetme ve özgürce yaşama imkânı.",
+  "cta": "Herkes gençlere iş vaat ediyor. Biz gençleri işveren yapmayı vaat ediyoruz.",
+  "vizyon2035": [
+    "Kars’taki bir genç, oyununu Tokyo’ya satıyor.",
+    "Aydın’da yetişen çilek, Berlin’de rafta.",
+    "Mahallenin elektriği, okulun çatısındaki panelden geliyor.",
+    "Atamaların puanları herkese açık, vekil maaşı haber olmaktan çıktı.",
+    "Ve kimse kimseye “tanıdığın var mı?” diye sormuyor."
+  ],
   "ideoloji": "Üretken Özgürlük",
   "partiAdi": "Sosyal İlerleyiş Partisi",
   "kisaAd": "SİP",

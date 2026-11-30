@@ -1,18 +1,18 @@
 const steps = [
   {
     title: "Başvuru",
-    text: "e-Devlet'ten. Sermaye, kefil, diploma istenmez.",
+    text: "e-Devlet’ten. Sermaye, kefil, diploma yok.",
   },
   {
-    title: "Üretim kampı",
-    text: "6 hafta, konaklamalı, harcırahlı.",
+    title: "Kamp",
+    text: "6 hafta, konaklamalı, harcırahlı eğitim.",
   },
   {
-    title: "Araç ve alan",
-    text: "Arazi, atölye, ekipman. Bedelsiz kullanım hakkı.",
+    title: "Alan",
+    text: "Arazi, atölye, ekipman. Bedelsiz kullanım.",
   },
   {
-    title: "Teknik destek",
+    title: "Destek",
     text: "3 yıl mentor ve uzman hattı.",
   },
   {
@@ -20,12 +20,12 @@ const steps = [
     text: "İlk sezonun girdisi ve sigortası kamudan.",
   },
   {
-    title: "Pazar ve ihracat",
+    title: "Pazar",
     text: "Ortak marka, lojistik, alıcı eşleştirme.",
   },
   {
-    title: "İyiliği devret",
-    text: "Ücret yok. İki yeni gence mentorluk.",
+    title: "Devret",
+    text: "Ücret yok. İki gence mentorluk.",
   },
 ];
 
@@ -33,10 +33,7 @@ export function StepChain() {
   return (
     <ol className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
       {steps.map((step, index) => (
-        <li
-          key={step.title}
-          className="relative rounded-card border border-ink/10 bg-white/80 p-5 shadow-soft"
-        >
+        <li key={step.title} className="card-surface relative p-5">
           <span className="text-xs font-semibold uppercase tracking-[0.16em] text-coral">
             {String(index + 1).padStart(2, "0")}
           </span>

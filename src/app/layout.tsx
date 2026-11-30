@@ -13,17 +13,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://onurerkanyildiz-dev.github.io/sosyal-ilerleyis-partisi"),
+  metadataBase: new URL("https://github.com/onurerkanyildiz-dev/sosyal-ilerleyis-partisi"),
   title: {
     default: `${sabitler.partiAdi} (${sabitler.kisaAd})`,
     template: `%s · ${sabitler.kisaAd}`,
   },
-  description:
-    "Para değil, yetenek. Türkiye'nin her gencine yeteneğine göre üretme, yönetme ve özgürce yaşama imkânı.",
+  description: sabitler.tagline,
   openGraph: {
     title: `${sabitler.partiAdi} — ${sabitler.slogan}`,
-    description:
-      "Kuruluş aşamasındaki bir siyasi hareketin tanıtım sitesi. Üretim, liyakat ve özgürlük.",
+    description: sabitler.tagline,
     locale: "tr_TR",
     type: "website",
   },

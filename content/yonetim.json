@@ -1,0 +1,84 @@
+{
+  "partide": [
+    "Her görev için kriter tablosu ve önceden ilan edilen ağırlıklar",
+    "Bağış adaylık getirmez, adaydan ücret alınmaz",
+    "Kör ön eleme: ad, memleket, tanıdık görünmez",
+    "Kurucu dahil herkese en fazla iki dönem",
+    "İl ve ilçe başkanlarına açık performans karnesi"
+  ],
+  "devlette": [
+    "Açık atama kaydı: her üst düzey atama gerekçesi ve puanıyla",
+    "Kayıtlı mülakat, puan dökümü ve itiraz hakkı",
+    "Bağımsız Liyakat Kurulu ve yıllık rapor",
+    "Yetenek Kapısı: yurt dışındaki gençlere dönemlik görev",
+    "Siyasetçi maaşına asgari ücretin 4 katı tavanı"
+  ],
+  "tekBaglilik": {
+    "baslik": "Devlette tarikata, cemaate, kapalı yapılanmaya yer yok",
+    "giris": "Devlette tek bağlılık var: Anayasa, hukuk ve liyakat. Kimsenin inancına karışmayız; ama hiçbir yapı devlete ya da partimize kadro yerleştiremez.",
+    "partide": [
+      "Aday ve yöneticiler hiçbir tarikat, cemaat ya da gizli yapılanmaya bağlı olmadığını yazılı olarak beyan eder",
+      "Aksi ortaya çıkan görevden alınır ve disipline sevk edilir",
+      "Partimiz hiçbir yapıyla oy pazarlığı ya da seçim anlaşması yapmaz"
+    ],
+    "devlette": [
+      "Kör eleme ve açık puanla atamalarda “referans ağı” etkisi biter",
+      "Devlet yurtları büyür; hiçbir öğrenci barınmak için bir yapıya muhtaç kalmaz",
+      "Kamunun eğitim ve gençlik protokolleri herkese açık ve denetlenebilir olur",
+      "Kamu kaynağı alan her vakıf ve derneğin hesapları açıktır"
+    ]
+  },
+  "bilim": {
+    "baslik": "Her masada bir profesör",
+    "giris": "Yönetimin her kademesinde Prof. Dr. unvanlı danışmanlar görev alır. Türkiye’nin 45 yaş altı genç profesörlerinden oluşan Genç Profesörler Danışma Kurulu, yönetimle sürekli toplantı ve iletişim hâlindedir.",
+    "secim": [
+      "Açık çağrıyla, alanında Prof. Dr. unvanı olan 45 yaş altı akademisyenler arasından",
+      "Bilimsel etki ve uygulama deneyimi puanlanır",
+      "Çıkar çatışması ve tek bağlılık beyanı"
+    ],
+    "calisma": [
+      "Her politika alanına en az bir profesör",
+      "Haftalık “bilim masası” toplantısı",
+      "İl yönetimlerine bölge üniversitelerinden danışman"
+    ],
+    "uretim": [
+      "Her önemli karar öncesi yazılı bilimsel görüş notu",
+      "Görüş notları herkese açık",
+      "Gölge Kabine’deki her genç bakana bir profesör mentor"
+    ]
+  },
+  "temiz": [
+    {
+      "baslik": "Açık mal bildirimi",
+      "metin": "Parti yöneticileri ve seçilmişlerimiz mal varlıklarını her yıl kamuoyuyla paylaşır."
+    },
+    {
+      "baslik": "Çıkar çatışması beyanı",
+      "metin": "Kararda kişisel çıkarı olan beyan eder ve oy kullanmaz."
+    },
+    {
+      "baslik": "Akraba yasağı",
+      "metin": "Yöneticilerin yakın akrabaları, yönettikleri birimde ücretli göreve getirilemez."
+    },
+    {
+      "baslik": "Açık görüşme kaydı",
+      "metin": "Yöneticilerimizin şirket ve lobi temsilcileriyle her görüşmesi kayda geçer ve yayımlanır."
+    }
+  ],
+  "ilk100Gun": [
+    { "gun": "1. gün", "baslik": "Maaş tavanı teklifi", "metin": "Siyasetçi maaşına asgari ücretin 4 katı tavanı Meclis’te." },
+    { "gun": "10. gün", "baslik": "Açık atama kaydı", "metin": "Üst düzey her atama gerekçesi ve puanıyla yayında." },
+    { "gun": "30. gün", "baslik": "Üret Türkiye pilotları", "metin": "Pilot iller ve ilk 10 hattın kontenjanları ilan edilir." },
+    { "gun": "45. gün", "baslik": "Gençlik Keşif Kartı", "metin": "26 yaş altına indirimli ya da ücretsiz yolculuk başlar." },
+    { "gun": "60. gün", "baslik": "Tek ekran, tek gün", "metin": "Şirket ve kooperatif kurmak e-Devlet’te bir günde biter." },
+    { "gun": "100. gün", "baslik": "İlk kamplar açılır", "metin": "İlk üretim kamplarına gençler girer." }
+  ],
+  "olculebilir": [
+    { "soz": "Gençler üretime katılacak", "gosterge": "Ne okulda ne işte olan genç oranı (TÜİK, her yıl)" },
+    { "soz": "Üret Türkiye gerçekten işleyecek", "gosterge": "Kamptan üretime geçiş oranı ve üçüncü yılında ayakta kalan işletme oranı, il il" },
+    { "soz": "Siyaset sadeleşecek", "gosterge": "Vekil maaşının net asgari ücrete oranı en fazla 4" },
+    { "soz": "Liyakat gelecek", "gosterge": "Gerekçesi ve puanıyla yayımlanan üst düzey atama oranı" },
+    { "soz": "Gençler ülkede kalacak", "gosterge": "Üniversite mezunlarının yurt dışına göç oranı (TÜİK)" },
+    { "soz": "Sofra ucuzlayacak", "gosterge": "Üretici ile market fiyatı arasındaki fark (TZOB)" }
+  ]
+}

@@ -18,8 +18,23 @@ html {
 
 body {
   color: var(--text);
-  background: var(--cream);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(18, 80, 107, 0.08), transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, rgba(226, 85, 59, 0.06), transparent 50%),
+    var(--cream);
   font-family: var(--font-inter), system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
 }
 
 ::selection {
@@ -33,27 +48,50 @@ body {
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center rounded-card bg-coral px-5 py-3 text-sm font-semibold text-white transition duration-300 hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral;
+    @apply inline-flex items-center justify-center rounded-card bg-coral px-5 py-3.5 text-sm font-semibold tracking-wide text-white shadow-[0_10px_30px_rgba(226,85,59,0.28)] transition duration-300 hover:-translate-y-0.5 hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center rounded-card border border-ink/15 bg-white/70 px-5 py-3 text-sm font-semibold text-ink backdrop-blur transition duration-300 hover:border-ink/30 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink;
+    @apply inline-flex items-center justify-center rounded-card border border-ink/15 bg-white/70 px-5 py-3.5 text-sm font-semibold text-ink backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:border-ink/30 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink;
   }
 
   .card-surface {
-    @apply rounded-card bg-white/80 shadow-soft backdrop-blur-sm;
+    @apply rounded-card border border-ink/[0.06] bg-white/80 shadow-soft backdrop-blur-sm;
   }
 
   .section-title {
-    @apply text-3xl font-extrabold tracking-tight text-ink sm:text-4xl;
+    @apply text-3xl font-extrabold tracking-tight text-ink sm:text-4xl lg:text-[2.75rem] lg:leading-[1.1];
   }
 
   .section-lead {
-    @apply mt-3 max-w-2xl text-base leading-relaxed text-muted sm:text-lg;
+    @apply mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg;
   }
 
-  .prose-sip p {
-    @apply text-base leading-relaxed text-muted;
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.2em] text-info;
+  }
+
+  .atmosphere {
+    background:
+      radial-gradient(90% 70% at 0% 0%, rgba(18, 80, 107, 0.14), transparent 55%),
+      radial-gradient(70% 60% at 100% 0%, rgba(226, 85, 59, 0.12), transparent 50%),
+      linear-gradient(180deg, #f7f4ee, #efe9df);
+  }
+
+  .ink-panel {
+    @apply relative overflow-hidden rounded-card bg-ink text-cream;
+  }
+
+  .ink-panel::after {
+    content: "";
+    position: absolute;
+    inset: auto -10% -30% auto;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 9999px;
+    background: rgba(226, 85, 59, 0.18);
+    filter: blur(40px);
+    pointer-events: none;
   }
 }
 
