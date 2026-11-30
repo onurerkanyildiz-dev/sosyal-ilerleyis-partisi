@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Callout } from "@/components/Callout";
+import { ExplainFlow } from "@/components/ExplainFlow";
 import { PageHero } from "@/components/PageHero";
+import { Reveal } from "@/components/Reveal";
+import { BalanceMark } from "@/components/illustrations/BrandMarks";
 import { yonetim } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -14,10 +18,46 @@ export default function LiyakatPage() {
       <PageHero
         eyebrow="Nasıl yöneteceğiz"
         title="Liyakat önce partimizde başlar"
-        lead="Kendi içinde liyakati uygulamayan bir partinin devlette uygulayacağına kimse inanmaz."
+        lead="Kendi içinde liyakati uygulamayan bir partinin devlette uygulayacağına kimse inanmaz. Bu sayfa yönetim modelimizi adım adım anlatır."
       />
 
-      <section className="container-site grid gap-6 py-14 sm:py-16 lg:grid-cols-2">
+      <ExplainFlow
+        title="Yönetimi dört adımda okuyun"
+        steps={[
+          {
+            label: "Sorun",
+            title: "Torpil ve güvensizlik",
+            text: "Atamalar gerekçesiz, maaşlar kopuk, kapalı yapılar etkiliyse gençler siyasetten uzaklaşır.",
+          },
+          {
+            label: "Neden önemli",
+            title: "Önce partide",
+            text: "Devlete liyakat vaat eden parti, önce kendi içinde kör eleme ve açık puan uygular.",
+          },
+          {
+            label: "Çözüm",
+            title: "Liyakat + bilim + temizlik",
+            text: "Tek bağlılık, Genç Profesörler, açık mal bildirimi, ilk 100 gün takvimi.",
+          },
+          {
+            label: "Sonuç",
+            title: "Ölçülebilir söz",
+            text: "Atama şeffaflığı, maaş oranı, NEET ve makas endeksi — tutmayan sözün hesabı açık.",
+          },
+        ]}
+      />
+
+      <section className="container-site grid items-center gap-8 py-6 lg:grid-cols-2">
+        <Reveal>
+          <BalanceMark className="w-full" />
+        </Reveal>
+        <Callout tone="coral" title="Liyakatin ön şartı">
+          Devlette tarikata, cemaate, kapalı yapılanmaya yer yok. Kimsenin
+          inancına karışmayız; hiçbir yapı kadro yerleştiremez.
+        </Callout>
+      </section>
+
+      <section className="container-site grid gap-6 py-10 sm:py-14 lg:grid-cols-2">
         <article className="card-surface p-6 sm:p-8">
           <h2 className="text-xl font-extrabold text-ink">Partide, ilk günden</h2>
           <ul className="mt-5 space-y-3">

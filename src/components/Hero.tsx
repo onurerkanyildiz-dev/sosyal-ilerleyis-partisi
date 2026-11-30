@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { TalentMark } from "@/components/illustrations/BrandMarks";
 import { sabitler } from "@/lib/content";
 
 export function Hero() {
@@ -18,7 +19,7 @@ export function Hero() {
         className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-cream to-transparent"
       />
 
-      <div className="container-site flex min-h-[calc(100svh-4.5rem)] flex-col justify-center py-16 sm:py-20">
+      <div className="container-site grid min-h-[calc(100svh-4.5rem)] items-center gap-10 py-16 sm:py-20 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="max-w-4xl">
           <p className="animate-fade-up eyebrow">{sabitler.partiAdi}</p>
           <p className="animate-fade-up mt-6 max-w-2xl text-lg font-medium leading-snug text-info sm:text-xl">
@@ -38,6 +39,9 @@ export function Hero() {
               Üret Türkiye&apos;yi keşfet
             </Link>
           </div>
+        </div>
+        <div className="animate-fade-in hidden justify-center lg:flex">
+          <TalentMark className="w-64 animate-drift xl:w-72" />
         </div>
       </div>
     </section>

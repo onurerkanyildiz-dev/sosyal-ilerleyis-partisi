@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Callout } from "@/components/Callout";
 import { CompareTable } from "@/components/CompareTable";
+import { ExplainFlow } from "@/components/ExplainFlow";
 import { PageHero } from "@/components/PageHero";
+import { Reveal } from "@/components/Reveal";
+import { TalentMark } from "@/components/illustrations/BrandMarks";
 import { sabitler } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -19,21 +23,57 @@ export default function HakkimizdaPage() {
         lead='SİP, sağ-sol ekseninin dışında duran bir üretim ve liyakat hareketidir. Sorduğumuz soru "kimden alalım?" değil, "kimi üretici yapalım?".'
       />
 
-      <section className="container-site py-10">
-        <div className="ink-panel px-6 py-10 sm:px-10">
-          <p className="relative eyebrow !text-coral">Manifesto</p>
-          <h2 className="relative mt-4 max-w-3xl text-2xl font-extrabold sm:text-3xl">
-            {sabitler.manifesto.baslik}
-          </h2>
-          <p className="relative mt-4 max-w-3xl text-base leading-relaxed text-cream/80">
-            {sabitler.manifesto.govde}
-          </p>
-        </div>
+      <ExplainFlow
+        title="Bizi nasıl okuyun?"
+        steps={[
+          {
+            label: "Sorun",
+            title: "Yanlış eksen",
+            text: "Gençler “sağ mı sol mu?” diye sorulunca asıl meseleyi kaçırır: üretim, liyakat, özgürlük.",
+          },
+          {
+            label: "Neden önemli",
+            title: "Konum netliği",
+            text: "Belirsiz konum, belirsiz vaat üretir. Gençler kiminle yürüyeceğini bilmek ister.",
+          },
+          {
+            label: "Çözüm",
+            title: "Biz / Biz değiliz",
+            text: "Altı satırlık konum tablosu. Manifesto ve iletişim ilkeleriyle desteklenir.",
+          },
+          {
+            label: "Sonuç",
+            title: "Ölçülebilir söz",
+            text: "Herkes iş vaat eder; biz gençleri işveren yapmayı vaat ederiz — ve bunu rakamla ölçeriz.",
+          },
+        ]}
+      />
+
+      <section className="container-site py-8">
+        <Reveal>
+          <div className="grid items-center gap-8 overflow-hidden rounded-card bg-ink px-6 py-10 text-cream sm:px-10 lg:grid-cols-[1.2fr_0.8fr]">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-coral">
+                Manifesto
+              </p>
+              <h2 className="mt-4 max-w-3xl text-2xl font-extrabold sm:text-3xl">
+                {sabitler.manifesto.baslik}
+              </h2>
+              <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream/80">
+                {sabitler.manifesto.govde}
+              </p>
+            </div>
+            <TalentMark className="mx-auto w-44" />
+          </div>
+        </Reveal>
       </section>
 
       <section className="container-site py-10 sm:py-14">
         <h2 className="section-title">Biz / Biz değiliz</h2>
-        <p className="section-lead">Konumumuz net: üretim ve liyakat.</p>
+        <p className="section-lead">
+          Konumumuz net: üretimi büyüten, kabiliyeti yöneten, özgürlüğü
+          genişleten, sakin ve ölçülebilir bir siyaset.
+        </p>
         <div className="mt-8">
           <CompareTable />
         </div>
@@ -51,9 +91,10 @@ export default function HakkimizdaPage() {
               Kısa biyografi, akademik geçmiş ve “Neden bu hareketi başlattım?”
               cümlesi burada yer alacak. Bu bölüm kurucu tarafından yazılacaktır.
             </p>
-            <p className="mt-4 rounded-card bg-cream px-4 py-3 text-sm text-info">
-              Placeholder: kurucu biyografisi ve fotoğraf bekleniyor.
-            </p>
+            <Callout tone="info" title="Placeholder">
+              Kurucu biyografisi ve fotoğraf bekleniyor. Siyasi figür fotoğrafı
+              ana sayfada yer almaz; odak gençlerdedir.
+            </Callout>
           </article>
 
           <article className="ink-panel p-6 sm:p-8">

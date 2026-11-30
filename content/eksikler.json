@@ -13,7 +13,9 @@
       "Tasarruf her yıl kuruşu kuruşuna gençlerin üretim fonuna aktarılır ve açıklanır.",
       "Partimizin vekilleri bu kuralı yasalaşmadan önce kendileri uygular. Uygulama biçimi avukatla belirlenecek."
     ],
-    "etkilesim": "maas-hesaplayici"
+    "etkilesim": "maas-hesaplayici",
+    "nedenOnemli": "Gençler siyaseti kendilerinden uzak, pahalı ve ayrıcalıklı görürse liyakate ve katılıma güvenmez. Maaş makası açıldıkça “neden çalışayım, neden üreteyim?” sorusu büyür.",
+    "olculebilirHedef": "Vekil maaşının net asgari ücrete oranı en fazla 4. Tasarruf her yıl Üret Türkiye fonuna aktarılır ve açıklanır."
   },
   {
     "slug": "liyakat",
@@ -27,7 +29,9 @@
       "Kamu mülakatları kayda alınır, itiraz hakkı tanınır.",
       "Bağımsız Liyakat Kurulu atamaları denetler ve rapor yayımlar.",
       "Kör ön eleme: ilk değerlendirmede ad, memleket ve tanıdık görünmez."
-    ]
+    ],
+    "nedenOnemli": "Torpil, diplomanın ve emeğin değerini düşürür. Gençler kamuya ve işe başvurmayı bırakır; yetenek ülke içinde değil tanıdık ağında dolaşır.",
+    "olculebilirHedef": "Üst düzey atamaların gerekçesi ve puanıyla yayımlanma oranı. Kör eleme ve itiraz hakkı standart olur."
   },
   {
     "slug": "genc-issizlik",
@@ -41,7 +45,9 @@
       "İkinci Şans Okulu: kısa, sertifikalı meslek eğitimi.",
       "Okula cezasız geri dönüş.",
       "Hedef: NEET oranını 5 yılda AB ortalamasına yaklaştırmak."
-    ]
+    ],
+    "nedenOnemli": "Ne okulda ne işte olan genç, hem bugünkü gelirini hem gelecekteki becerisini kaybeder. Ülke üretici değil tüketici nesil büyütür.",
+    "olculebilirHedef": "NEET oranını 5 yılda AB ortalamasına yaklaştırmak. Üret Türkiye ve İkinci Şans Okulu ile ölçülebilir geçiş."
   },
   {
     "slug": "beyin-gocu",
@@ -55,7 +61,9 @@
       "“Kal ve kur” paketi: ofis, mentor, ilk müşteri.",
       "Yazılım ve oyun stüdyolarına ihracat desteği.",
       "Diasporadaki Türk mühendislerle uzaktan ortak projeler."
-    ]
+    ],
+    "nedenOnemli": "Nitelikli gençler gittikçe vergi, inovasyon ve mentorluk da gider. Kalan gençler “burada gelecek yok” mesajını içselleştirir.",
+    "olculebilirHedef": "Üniversite mezunlarının yurt dışına göç oranını düşürmek. “Kal ve kur” paketleriyle yerelde stüdyo/kooperatif artışı."
   },
   {
     "slug": "vergi",
@@ -69,7 +77,9 @@
       "Programdan çıkan gence ilk 3 yıl sade “Genç Üretici” vergi statüsü.",
       "Dolaylı vergi payını üretim büyüdükçe düşürmek.",
       "Her vergi kararı için gençler üzerindeki etki analizi yayımlanır."
-    ]
+    ],
+    "nedenOnemli": "Dolaylı vergi yükü geliri düşük gencin market sepetinde daha ağırdır. Üretim teşvik edilmezse vergi tabanı daralır, yük yine tüketime biner.",
+    "olculebilirHedef": "Dolaylı vergi payını üretim tabanı büyüdükçe yıllık hedeflerle düşürmek. Genç Üretici statüsüyle ilk 3 yıl sade vergi."
   },
   {
     "slug": "gida-fiyatlari",
@@ -83,7 +93,9 @@
       "Her ilçede belediye destekli üretici pazarı ve soğuk hava deposu.",
       "Fiyat zincirinde her halkanın payını gösteren açık “makas endeksi”.",
       "Okul, hastane ve yurtların gıda alımında yerel genç üreticiye öncelik."
-    ]
+    ],
+    "nedenOnemli": "Tarlada ucuz rafta pahalıysa hem üretici genç hem tüketici genç kaybeder. Sofra enflasyonu güveni ve tasarrufu eritir.",
+    "olculebilirHedef": "Üretici–market fiyat farkını (TZOB makas endeksi) şeffaf izlemek ve kısaltmak. Yerel genç üreticiye kamu alım önceliği."
   },
   {
     "slug": "enerji",
@@ -97,7 +109,9 @@
       "Okul, spor salonu, belediye binası çatıları panele açılır.",
       "Isı pompası ve çatı GES montajı için ücretsiz teknisyen eğitimi.",
       "Üretilen elektrik önce o mahallede, uygun fiyatla kullanılır."
-    ]
+    ],
+    "nedenOnemli": "Enerji ithalatı döviz kaybı ve fatura yükü demektir. Gençler yüksek faturayla hem ev hem atölye kuramaz.",
+    "olculebilirHedef": "Mahalle ölçeğinde Güneş Kooperatifleri; üretilen elektriğin önce yerelde uygun fiyatla kullanımı."
   },
   {
     "slug": "deprem",
@@ -111,7 +125,9 @@
       "Gençlerin kurduğu denetim ve güçlendirme şirketlerine kamu işlerinde öncelik.",
       "Bina bazında değil ada bazında, mahalleliyle birlikte tasarlanan dönüşüm.",
       "Açık deprem haritası: her binanın risk durumu sorgulanabilir."
-    ]
+    ],
+    "nedenOnemli": "Riskli bina stoku yüksekken usta ve mühendis kıtlığı dönüşümü yavaşlatır. Gençler güvensiz kentte gelecek planlayamaz.",
+    "olculebilirHedef": "Güçlendirme Ustaları Akademisi mezun sayısı; ada bazlı dönüşüm ve açık risk haritası kapsamı."
   },
   {
     "slug": "konut",
@@ -125,7 +141,9 @@
       "Boş kamu binaları ortak yaşam alanına dönüştürülür.",
       "Öğrenci yurtlarında ücretsiz ya da maliyetine kapasite artışı.",
       "İlk ev için kamu güvenceli, uzun vadeli genç kredi modeli."
-    ]
+    ],
+    "nedenOnemli": "Yüksek kira, bağımsız yaşamı, eğitimi ve şehirler arası hareketi erteler. Evlenmek ve iş kurmak da gecikir.",
+    "olculebilirHedef": "Kirası gelire bağlı Gençlik Konutu kapasitesi; boş kamu binalarının ortak yaşam alanına dönüşümü."
   },
   {
     "slug": "kadin-istihdami",
@@ -139,7 +157,9 @@
       "Üretim kamplarında ücretsiz çocuk bakımı.",
       "Kadın üreticilere e-ihracat ve marka desteği.",
       "Her programda kadın katılım oranı ayrı raporlanır."
-    ]
+    ],
+    "nedenOnemli": "Bakım yükü genç kadınları üretimden koparır. Ülke işgücünün yarısını kaybeder; eşitsizlik kuşaklar boyu sürer.",
+    "olculebilirHedef": "Bakım kooperatifleri ve kamp kreşleriyle kadın katılım oranının program bazında yükselmesi ve raporlanması."
   },
   {
     "slug": "burokrasi",
@@ -153,6 +173,8 @@
       "Kamu kurumlarında bekleme süresine üst sınır ve sade dil zorunluluğu.",
       "30 yaş altına ücretsiz psikolojik destek.",
       "Her yeni düzenlemeye ‘gençlerin stresini artırıyor mu?’ testi."
-    ]
+    ],
+    "nedenOnemli": "Uzun, belirsiz kamu işlemleri girişimi ve güveni öldürür. Gençler “devlet kapısı yorar” diyerek kaçınır.",
+    "olculebilirHedef": "Şirket, kooperatif ve kira işlemlerinin e-Devlet’te bir günde bitmesi; bekleme süresi üst sınırı."
   }
 ]
